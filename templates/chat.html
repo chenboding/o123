@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>O泡 - 聊天室</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body class="chat-page">
+  <div class="chat-container">
+    <header class="chat-header">
+      <img class="avatar" src="/static/img/avatar-me.svg" alt="头像" />
+      <div class="room">房间：{{ room_name }}</div>
+      <div class="me">我：{{ nickname }}</div>
+      <button id="btnHistory" class="btn">历史记录</button>
+      <button id="btnLogout" class="btn danger">退出</button>
+    </header>
+    <div class="chat-body">
+      <aside class="sidebar">
+        <div class="sidebar-title">在线用户</div>
+        <ul id="onlineUsers" class="user-list"></ul>
+      </aside>
+      <main class="chat-main">
+        <ul id="messages" class="messages"></ul>
+      </main>
+    </div>
+    <footer class="chat-footer">
+      <div class="toolbar">
+        <button class="btn" data-at="@成小理">@成小理</button>
+        <button class="btn" data-at="@音乐一下">@音乐一下</button>
+        <button class="btn" data-at="@电影">@电影</button>
+        <button class="btn" data-at="@天气">@天气</button>
+        <!-- 修改：将“@新闻”按钮改为“@新闻一下”以匹配后端指令 -->
+        <button class="btn" data-at="@新闻一下">@新闻一下</button>
+        <button class="btn" data-at="@小视频">@小视频</button>
+        <span class="emoji-hint">支持常用Emoji：如 😊 😂 👍 🎉 ❤️</span>
+      </div>
+      <div class="input-row">
+        <input id="input" type="text" placeholder="输入消息，支持Emoji（如😊），支持@指令" />
+        <button id="send" class="btn primary">发送</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/static/js/jquery-3.7.1.min.js"></script>
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>
