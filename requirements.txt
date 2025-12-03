@@ -1,0 +1,5 @@
+tornado==6.4.1
+httpx==0.27.0
+- $env:SILICONFLOW_API_KEY="sk-pbnoxjqzkunghlsdpvcbpmxvkseqtbbcywfzufjlfcbgmxnj"
+- $env:SILICONFLOW_MODEL="Qwen/Qwen2.5-7B-Instruct"
+- $env:SILICONFLOW_API_URL=" https://api.siliconflow.cn/v1/ "
